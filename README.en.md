@@ -74,4 +74,4 @@ Data is stored in `alunos.txt` (students) and `professores.txt` (teachers), in t
 
 ---
 
-Developed by [Maria Brito](https://mariabdev.netlify.app/)
+Developed by [Maria Brito](https://dudabrito.netlify.app/)

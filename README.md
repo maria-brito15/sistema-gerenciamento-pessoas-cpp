@@ -74,4 +74,4 @@ Os dados ficam em `alunos.txt` e `professores.txt`, neste formato:
 
 ---
 
-Desenvolvido por [Maria Brito](https://mariabdev.netlify.app/)
+Desenvolvido por [Maria Brito](https://dudabrito.netlify.app/)
